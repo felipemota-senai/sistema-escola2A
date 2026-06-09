@@ -12,5 +12,5 @@ Exemplo:
 
 Lista:
 
-| seu-nome | RM: seu-rm | sua-branch |
+| Bárbara Cortez | RM: 2959 | feature/barbara-cortez |
 
