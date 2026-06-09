@@ -12,5 +12,9 @@ Exemplo:
 
 Lista:
 
-| seu-nome | RM: seu-rm | sua-branch |
+| Davi | RM: seu-2984| feature/Davi |
+
+
+
+Davi Landin da Silva 2984
 
